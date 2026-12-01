@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T21:38:20.078114-06:00",
+  "generated_at": "2026-12-01T03:38:10.216191-06:00",
   "source": "https://www.cinetecanacional.net/",
   "days": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "sedes": {
     "003": {
@@ -2169,14 +2169,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-11-30",
-          "time": "21:00",
-          "datetime": "2026-11-30T21:00:00-06:00",
-          "session_id": "52607",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=52607&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-01",
