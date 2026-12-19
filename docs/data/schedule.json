@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T17:58:17.932811-06:00",
+  "generated_at": "2026-12-19T11:28:57.683882-06:00",
   "source": "https://www.cinetecanacional.net/",
   "days": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "sedes": {
     "003": {
@@ -68,14 +68,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00007898&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "20:00",
-          "datetime": "2026-12-18T20:00:00-06:00",
-          "session_id": "53262",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53262&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -177,22 +169,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008662&cinemas=002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "18:20",
-          "datetime": "2026-12-18T18:20:00-06:00",
-          "session_id": "56744",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56744&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "20:30",
-          "datetime": "2026-12-18T20:30:00-06:00",
-          "session_id": "56745",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56745&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
@@ -435,14 +411,6 @@
       "showtimes": [
         {
           "sede": "001",
-          "date": "2026-12-18",
-          "time": "19:10",
-          "datetime": "2026-12-18T19:10:00-06:00",
-          "session_id": "17968",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17968&visLang=1"
-        },
-        {
-          "sede": "001",
           "date": "2026-12-19",
           "time": "13:00",
           "datetime": "2026-12-19T13:00:00-06:00",
@@ -625,14 +593,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009309&cinemas=002",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "19:10",
-          "datetime": "2026-12-18T19:10:00-06:00",
-          "session_id": "56733",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56733&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
@@ -830,30 +790,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009482&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "17:30",
-          "datetime": "2026-12-18T17:30:00-06:00",
-          "session_id": "56735",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56735&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "datetime": "2026-12-18T18:00:00-06:00",
-          "session_id": "17976",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17976&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "19:30",
-          "datetime": "2026-12-18T19:30:00-06:00",
-          "session_id": "56736",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56736&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
@@ -1192,14 +1128,6 @@
       "showtimes": [
         {
           "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:45",
-          "datetime": "2026-12-18T18:45:00-06:00",
-          "session_id": "53252",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53252&visLang=1"
-        },
-        {
-          "sede": "003",
           "date": "2026-12-19",
           "time": "18:45",
           "datetime": "2026-12-19T18:45:00-06:00",
@@ -1262,14 +1190,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009552&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "20:30",
-          "datetime": "2026-12-18T20:30:00-06:00",
-          "session_id": "53253",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53253&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -1398,14 +1318,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009716&cinemas=001",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "datetime": "2026-12-18T18:00:00-06:00",
-          "session_id": "17983",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17983&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-19",
@@ -1539,14 +1451,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009857&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:30",
-          "datetime": "2026-12-18T18:30:00-06:00",
-          "session_id": "53265",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53265&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -1754,22 +1658,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010151&cinemas=001,003",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "19:00",
-          "datetime": "2026-12-18T19:00:00-06:00",
-          "session_id": "17960",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17960&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "20:30",
-          "datetime": "2026-12-18T20:30:00-06:00",
-          "session_id": "53248",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53248&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-19",
@@ -1996,14 +1884,6 @@
       "showtimes": [
         {
           "sede": "003",
-          "date": "2026-12-18",
-          "time": "20:30",
-          "datetime": "2026-12-18T20:30:00-06:00",
-          "session_id": "53233",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53233&visLang=1"
-        },
-        {
-          "sede": "003",
           "date": "2026-12-19",
           "time": "20:30",
           "datetime": "2026-12-19T20:30:00-06:00",
@@ -2063,22 +1943,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010184&cinemas=002",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "18:30",
-          "datetime": "2026-12-18T18:30:00-06:00",
-          "session_id": "56758",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56758&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "20:20",
-          "datetime": "2026-12-18T20:20:00-06:00",
-          "session_id": "56759",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56759&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
@@ -2278,14 +2142,6 @@
       "showtimes": [
         {
           "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "datetime": "2026-12-18T18:00:00-06:00",
-          "session_id": "53232",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53232&visLang=1"
-        },
-        {
-          "sede": "003",
           "date": "2026-12-19",
           "time": "18:00",
           "datetime": "2026-12-19T18:00:00-06:00",
@@ -2327,7 +2183,7 @@
       ],
       "letterboxd": {
         "url": "https://letterboxd.com/film/salvation-2026/",
-        "rating": 3.3
+        "rating": 3.4
       },
       "preview": "p/HO00010213/"
     },
@@ -2348,14 +2204,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010241&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "21:00",
-          "datetime": "2026-12-18T21:00:00-06:00",
-          "session_id": "53260",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53260&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -2439,7 +2287,7 @@
       ],
       "letterboxd": {
         "url": "https://letterboxd.com/film/naza/",
-        "rating": 4.6
+        "rating": 4.5
       },
       "preview": "p/HO00010241/"
     },
@@ -2483,14 +2331,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010255&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "20:30",
-          "datetime": "2026-12-18T20:30:00-06:00",
-          "session_id": "53266",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53266&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -2555,14 +2395,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:30",
-          "datetime": "2026-12-18T18:30:00-06:00",
-          "session_id": "53224",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53224&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -2667,22 +2499,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270&cinemas=002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "18:50",
-          "datetime": "2026-12-18T18:50:00-06:00",
-          "session_id": "56753",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56753&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "20:50",
-          "datetime": "2026-12-18T20:50:00-06:00",
-          "session_id": "56754",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56754&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -2941,14 +2757,6 @@
       "showtimes": [
         {
           "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:15",
-          "datetime": "2026-12-18T18:15:00-06:00",
-          "session_id": "53244",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53244&visLang=1"
-        },
-        {
-          "sede": "003",
           "date": "2026-12-19",
           "time": "18:15",
           "datetime": "2026-12-19T18:15:00-06:00",
@@ -3011,22 +2819,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010273&cinemas=002",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "17:50",
-          "datetime": "2026-12-18T17:50:00-06:00",
-          "session_id": "56741",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56741&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "19:50",
-          "datetime": "2026-12-18T19:50:00-06:00",
-          "session_id": "56742",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56742&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
@@ -3227,14 +3019,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010305&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:45",
-          "datetime": "2026-12-18T18:45:00-06:00",
-          "session_id": "53242",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53242&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-19",
@@ -3445,14 +3229,6 @@
       "showtimes": [
         {
           "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "datetime": "2026-12-18T18:00:00-06:00",
-          "session_id": "53261",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53261&visLang=1"
-        },
-        {
-          "sede": "003",
           "date": "2026-12-19",
           "time": "14:00",
           "datetime": "2026-12-19T14:00:00-06:00",
@@ -3552,30 +3328,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010394&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "18:15",
-          "datetime": "2026-12-18T18:15:00-06:00",
-          "session_id": "17972",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17972&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "20:00",
-          "datetime": "2026-12-18T20:00:00-06:00",
-          "session_id": "17973",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17973&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "21:00",
-          "datetime": "2026-12-18T21:00:00-06:00",
-          "session_id": "56738",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56738&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
@@ -3898,30 +3650,6 @@
       "showtimes": [
         {
           "sede": "002",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "datetime": "2026-12-18T18:00:00-06:00",
-          "session_id": "56747",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56747&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "19:05",
-          "datetime": "2026-12-18T19:05:00-06:00",
-          "session_id": "17953",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17953&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "20:40",
-          "datetime": "2026-12-18T20:40:00-06:00",
-          "session_id": "56748",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56748&visLang=1"
-        },
-        {
-          "sede": "002",
           "date": "2026-12-19",
           "time": "13:00",
           "datetime": "2026-12-19T13:00:00-06:00",
@@ -4226,30 +3954,6 @@
       "showtimes": [
         {
           "sede": "002",
-          "date": "2026-12-18",
-          "time": "18:10",
-          "datetime": "2026-12-18T18:10:00-06:00",
-          "session_id": "56750",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56750&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "19:45",
-          "datetime": "2026-12-18T19:45:00-06:00",
-          "session_id": "17977",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17977&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "20:10",
-          "datetime": "2026-12-18T20:10:00-06:00",
-          "session_id": "56751",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56751&visLang=1"
-        },
-        {
-          "sede": "002",
           "date": "2026-12-19",
           "time": "12:10",
           "datetime": "2026-12-19T12:10:00-06:00",
@@ -4530,22 +4234,6 @@
       "showtimes": [
         {
           "sede": "002",
-          "date": "2026-12-18",
-          "time": "19:00",
-          "datetime": "2026-12-18T19:00:00-06:00",
-          "session_id": "56730",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56730&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "21:00",
-          "datetime": "2026-12-18T21:00:00-06:00",
-          "session_id": "53243",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53243&visLang=1"
-        },
-        {
-          "sede": "002",
           "date": "2026-12-19",
           "time": "12:00",
           "datetime": "2026-12-19T12:00:00-06:00",
@@ -4784,30 +4472,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010399&cinemas=001,003",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "17:40",
-          "datetime": "2026-12-18T17:40:00-06:00",
-          "session_id": "17956",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17956&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "19:50",
-          "datetime": "2026-12-18T19:50:00-06:00",
-          "session_id": "17957",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17957&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "21:00",
-          "datetime": "2026-12-18T21:00:00-06:00",
-          "session_id": "53551",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53551&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-19",
@@ -5074,22 +4738,6 @@
       "showtimes": [
         {
           "sede": "003",
-          "date": "2026-12-18",
-          "time": "18:00",
-          "datetime": "2026-12-18T18:00:00-06:00",
-          "session_id": "53258",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53258&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "20:45",
-          "datetime": "2026-12-18T20:45:00-06:00",
-          "session_id": "53259",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53259&visLang=1"
-        },
-        {
-          "sede": "003",
           "date": "2026-12-19",
           "time": "18:00",
           "datetime": "2026-12-19T18:00:00-06:00",
@@ -5192,22 +4840,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010401&cinemas=001,002",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "19:30",
-          "datetime": "2026-12-18T19:30:00-06:00",
-          "session_id": "17964",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17964&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "19:40",
-          "datetime": "2026-12-18T19:40:00-06:00",
-          "session_id": "56756",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56756&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-19",
@@ -5527,30 +5159,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010409&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-18",
-          "time": "19:00",
-          "datetime": "2026-12-18T19:00:00-06:00",
-          "session_id": "17980",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17980&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "20:00",
-          "datetime": "2026-12-18T20:00:00-06:00",
-          "session_id": "56761",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56761&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-18",
-          "time": "20:00",
-          "datetime": "2026-12-18T20:00:00-06:00",
-          "session_id": "53256",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53256&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
@@ -5911,14 +5519,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-18",
-          "time": "18:40",
-          "datetime": "2026-12-18T18:40:00-06:00",
-          "session_id": "56739",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56739&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-19",
