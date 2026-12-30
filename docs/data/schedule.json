@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T19:43:17.274231-06:00",
+  "generated_at": "2026-12-30T14:06:16.048637-06:00",
   "source": "https://www.cinetecanacional.net/",
   "days": [
-    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
   ],
   "sedes": {
     "003": {
@@ -133,14 +133,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008662&cinemas=002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "20:30",
-          "datetime": "2026-12-29T20:30:00-06:00",
-          "session_id": "57184",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57184&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-30",
@@ -356,6 +348,46 @@
           "datetime": "2027-01-04T21:00:00-06:00",
           "session_id": "53868",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53868&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "13:40",
+          "datetime": "2027-01-05T13:40:00-06:00",
+          "session_id": "57427",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57427&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "16:00",
+          "datetime": "2027-01-05T16:00:00-06:00",
+          "session_id": "57451",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57451&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "18:20",
+          "datetime": "2027-01-05T18:20:00-06:00",
+          "session_id": "57452",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57452&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "20:30",
+          "datetime": "2027-01-05T20:30:00-06:00",
+          "session_id": "57453",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57453&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "datetime": "2027-01-05T21:00:00-06:00",
+          "session_id": "53934",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53934&visLang=1"
         }
       ],
       "letterboxd": {
@@ -381,22 +413,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008732&cinemas=001",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-29",
-          "time": "19:15",
-          "datetime": "2026-12-29T19:15:00-06:00",
-          "session_id": "18215",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18215&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-30",
-          "time": "13:20",
-          "datetime": "2026-12-30T13:20:00-06:00",
-          "session_id": "18238",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18238&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-30",
@@ -540,6 +556,38 @@
           "datetime": "2027-01-04T19:15:00-06:00",
           "session_id": "18383",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18383&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "13:20",
+          "datetime": "2027-01-05T13:20:00-06:00",
+          "session_id": "18485",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18485&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "15:20",
+          "datetime": "2027-01-05T15:20:00-06:00",
+          "session_id": "18486",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18486&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "17:15",
+          "datetime": "2027-01-05T17:15:00-06:00",
+          "session_id": "18487",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18487&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "19:15",
+          "datetime": "2027-01-05T19:15:00-06:00",
+          "session_id": "18488",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18488&visLang=1"
         }
       ],
       "letterboxd": {
@@ -565,14 +613,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009309&cinemas=002",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-30",
-          "time": "13:10",
-          "datetime": "2026-12-30T13:10:00-06:00",
-          "session_id": "57213",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57213&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-30",
@@ -732,6 +772,38 @@
           "datetime": "2027-01-04T19:10:00-06:00",
           "session_id": "57395",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57395&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "12:50",
+          "datetime": "2027-01-05T12:50:00-06:00",
+          "session_id": "57423",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57423&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "14:50",
+          "datetime": "2027-01-05T14:50:00-06:00",
+          "session_id": "57439",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57439&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "17:10",
+          "datetime": "2027-01-05T17:10:00-06:00",
+          "session_id": "57440",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57440&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "19:10",
+          "datetime": "2027-01-05T19:10:00-06:00",
+          "session_id": "57441",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57441&visLang=1"
         }
       ],
       "letterboxd": null,
@@ -754,22 +826,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009482&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "19:30",
-          "datetime": "2026-12-29T19:30:00-06:00",
-          "session_id": "57173",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57173&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-30",
-          "time": "13:30",
-          "datetime": "2026-12-30T13:30:00-06:00",
-          "session_id": "57218",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57218&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-30",
@@ -1065,6 +1121,62 @@
           "datetime": "2027-01-04T19:30:00-06:00",
           "session_id": "57410",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57410&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "13:30",
+          "datetime": "2027-01-05T13:30:00-06:00",
+          "session_id": "57425",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57425&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "14:10",
+          "datetime": "2027-01-05T14:10:00-06:00",
+          "session_id": "18478",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18478&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "14:30",
+          "datetime": "2027-01-05T14:30:00-06:00",
+          "session_id": "53906",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53906&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "15:40",
+          "datetime": "2027-01-05T15:40:00-06:00",
+          "session_id": "57444",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57444&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "17:30",
+          "datetime": "2027-01-05T17:30:00-06:00",
+          "session_id": "57445",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57445&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "18:00",
+          "datetime": "2027-01-05T18:00:00-06:00",
+          "session_id": "18480",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18480&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "19:30",
+          "datetime": "2027-01-05T19:30:00-06:00",
+          "session_id": "57446",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57446&visLang=1"
         }
       ],
       "letterboxd": {
@@ -1161,6 +1273,22 @@
           "datetime": "2027-01-04T18:45:00-06:00",
           "session_id": "53856",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53856&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "14:15",
+          "datetime": "2027-01-05T14:15:00-06:00",
+          "session_id": "53907",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53907&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:45",
+          "datetime": "2027-01-05T18:45:00-06:00",
+          "session_id": "53925",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53925&visLang=1"
         }
       ],
       "letterboxd": {
@@ -1186,14 +1314,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009552&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "20:30",
-          "datetime": "2026-12-29T20:30:00-06:00",
-          "session_id": "53731",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53731&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-30",
@@ -1226,14 +1346,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009789&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "21:00",
-          "datetime": "2026-12-29T21:00:00-06:00",
-          "session_id": "53730",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53730&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-30",
@@ -1313,6 +1425,22 @@
           "datetime": "2027-01-04T21:00:00-06:00",
           "session_id": "53864",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53864&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "16:30",
+          "datetime": "2027-01-05T16:30:00-06:00",
+          "session_id": "53917",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53917&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "datetime": "2027-01-05T21:00:00-06:00",
+          "session_id": "53937",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53937&visLang=1"
         }
       ],
       "letterboxd": null,
@@ -1335,14 +1463,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009857&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "20:45",
-          "datetime": "2026-12-29T20:45:00-06:00",
-          "session_id": "53732",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53732&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-30",
@@ -1414,6 +1534,22 @@
           "datetime": "2027-01-04T19:00:00-06:00",
           "session_id": "53854",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53854&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "17:00",
+          "datetime": "2027-01-05T17:00:00-06:00",
+          "session_id": "53913",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53913&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "19:00",
+          "datetime": "2027-01-05T19:00:00-06:00",
+          "session_id": "53924",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53924&visLang=1"
         }
       ],
       "letterboxd": {
@@ -1439,14 +1575,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009858&cinemas=002",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "19:40",
-          "datetime": "2026-12-29T19:40:00-06:00",
-          "session_id": "57171",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57171&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-30",
@@ -1582,6 +1710,30 @@
           "datetime": "2027-01-04T19:40:00-06:00",
           "session_id": "57393",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57393&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "14:40",
+          "datetime": "2027-01-05T14:40:00-06:00",
+          "session_id": "57424",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57424&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "17:20",
+          "datetime": "2027-01-05T17:20:00-06:00",
+          "session_id": "57442",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57442&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "19:40",
+          "datetime": "2027-01-05T19:40:00-06:00",
+          "session_id": "57443",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57443&visLang=1"
         }
       ],
       "letterboxd": {
@@ -1656,22 +1808,6 @@
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010151&cinemas=001,003",
       "showtimes": [
         {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "20:30",
-          "datetime": "2026-12-29T20:30:00-06:00",
-          "session_id": "53734",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53734&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-30",
-          "time": "13:10",
-          "datetime": "2026-12-30T13:10:00-06:00",
-          "session_id": "18232",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18232&visLang=1"
-        },
-        {
           "sede": "001",
           "date": "2026-12-30",
           "time": "16:00",
@@ -1734,6 +1870,14 @@
           "datetime": "2027-01-04T18:00:00-06:00",
           "session_id": "53862",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53862&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:00",
+          "datetime": "2027-01-05T18:00:00-06:00",
+          "session_id": "53930",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53930&visLang=1"
         }
       ],
       "letterboxd": {
@@ -1798,6 +1942,14 @@
           "datetime": "2027-01-04T20:45:00-06:00",
           "session_id": "53870",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53870&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "20:45",
+          "datetime": "2027-01-05T20:45:00-06:00",
+          "session_id": "53938",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53938&visLang=1"
         }
       ],
       "letterboxd": null,
@@ -1859,6 +2011,14 @@
           "datetime": "2027-01-04T15:30:00-06:00",
           "session_id": "53893",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53893&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "15:30",
+          "datetime": "2027-01-05T15:30:00-06:00",
+          "session_id": "53903",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53903&visLang=1"
         }
       ],
       "letterboxd": {
@@ -1963,6 +2123,22 @@
           "datetime": "2027-01-04T20:00:00-06:00",
           "session_id": "53872",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53872&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "16:00",
+          "datetime": "2027-01-05T16:00:00-06:00",
+          "session_id": "53919",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53919&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "20:00",
+          "datetime": "2027-01-05T20:00:00-06:00",
+          "session_id": "53923",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53923&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2339,6 +2515,94 @@
           "datetime": "2027-01-04T21:00:00-06:00",
           "session_id": "53867",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53867&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "13:10",
+          "datetime": "2027-01-05T13:10:00-06:00",
+          "session_id": "57429",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57429&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "13:15",
+          "datetime": "2027-01-05T13:15:00-06:00",
+          "session_id": "18470",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18470&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "15:20",
+          "datetime": "2027-01-05T15:20:00-06:00",
+          "session_id": "57457",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57457&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "15:30",
+          "datetime": "2027-01-05T15:30:00-06:00",
+          "session_id": "18471",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18471&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "16:30",
+          "datetime": "2027-01-05T16:30:00-06:00",
+          "session_id": "53915",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53915&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "17:40",
+          "datetime": "2027-01-05T17:40:00-06:00",
+          "session_id": "18472",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18472&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "17:40",
+          "datetime": "2027-01-05T17:40:00-06:00",
+          "session_id": "57458",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57458&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:45",
+          "datetime": "2027-01-05T18:45:00-06:00",
+          "session_id": "53926",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53926&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "19:50",
+          "datetime": "2027-01-05T19:50:00-06:00",
+          "session_id": "18473",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18473&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "19:50",
+          "datetime": "2027-01-05T19:50:00-06:00",
+          "session_id": "57459",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57459&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "datetime": "2027-01-05T21:00:00-06:00",
+          "session_id": "53935",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53935&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2364,14 +2628,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010255&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "20:30",
-          "datetime": "2026-12-29T20:30:00-06:00",
-          "session_id": "53735",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53735&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-30",
@@ -2427,6 +2683,14 @@
           "datetime": "2027-01-04T20:30:00-06:00",
           "session_id": "53871",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53871&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "20:30",
+          "datetime": "2027-01-05T20:30:00-06:00",
+          "session_id": "53921",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53921&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2507,6 +2771,14 @@
           "datetime": "2027-01-04T18:30:00-06:00",
           "session_id": "53857",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53857&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:30",
+          "datetime": "2027-01-05T18:30:00-06:00",
+          "session_id": "53928",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53928&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2572,14 +2844,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270&cinemas=002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "19:20",
-          "datetime": "2026-12-29T19:20:00-06:00",
-          "session_id": "57157",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57157&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-30",
@@ -2659,6 +2923,14 @@
           "datetime": "2027-01-04T15:00:00-06:00",
           "session_id": "53895",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53895&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "15:00",
+          "datetime": "2027-01-05T15:00:00-06:00",
+          "session_id": "53904",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53904&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2723,6 +2995,14 @@
           "datetime": "2027-01-04T18:15:00-06:00",
           "session_id": "53859",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53859&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:15",
+          "datetime": "2027-01-05T18:15:00-06:00",
+          "session_id": "53929",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53929&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2787,6 +3067,14 @@
           "datetime": "2027-01-04T16:15:00-06:00",
           "session_id": "53890",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53890&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "16:15",
+          "datetime": "2027-01-05T16:15:00-06:00",
+          "session_id": "53918",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53918&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2883,6 +3171,14 @@
           "datetime": "2027-01-04T14:00:00-06:00",
           "session_id": "53879",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53879&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "14:00",
+          "datetime": "2027-01-05T14:00:00-06:00",
+          "session_id": "53910",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53910&visLang=1"
         }
       ],
       "letterboxd": {
@@ -2979,6 +3275,22 @@
           "datetime": "2027-01-04T18:00:00-06:00",
           "session_id": "53861",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53861&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "14:00",
+          "datetime": "2027-01-05T14:00:00-06:00",
+          "session_id": "53908",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53908&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:00",
+          "datetime": "2027-01-05T18:00:00-06:00",
+          "session_id": "53911",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53911&visLang=1"
         }
       ],
       "letterboxd": null,
@@ -3240,6 +3552,62 @@
           "datetime": "2027-01-04T21:00:00-06:00",
           "session_id": "57415",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57415&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "13:20",
+          "datetime": "2027-01-05T13:20:00-06:00",
+          "session_id": "57432",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57432&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "16:30",
+          "datetime": "2027-01-05T16:30:00-06:00",
+          "session_id": "53916",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53916&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "16:40",
+          "datetime": "2027-01-05T16:40:00-06:00",
+          "session_id": "18491",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18491&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "16:40",
+          "datetime": "2027-01-05T16:40:00-06:00",
+          "session_id": "57460",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57460&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "18:15",
+          "datetime": "2027-01-05T18:15:00-06:00",
+          "session_id": "18492",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18492&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "20:00",
+          "datetime": "2027-01-05T20:00:00-06:00",
+          "session_id": "18493",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18493&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "datetime": "2027-01-05T21:00:00-06:00",
+          "session_id": "57461",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57461&visLang=1"
         }
       ],
       "letterboxd": {
@@ -3265,22 +3633,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010395&cinemas=001,002",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-29",
-          "time": "19:20",
-          "datetime": "2026-12-29T19:20:00-06:00",
-          "session_id": "18201",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18201&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "20:40",
-          "datetime": "2026-12-29T20:40:00-06:00",
-          "session_id": "57162",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57162&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-30",
@@ -3353,22 +3705,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010396&cinemas=001,002",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-29",
-          "time": "19:45",
-          "datetime": "2026-12-29T19:45:00-06:00",
-          "session_id": "18224",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18224&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "20:10",
-          "datetime": "2026-12-29T20:10:00-06:00",
-          "session_id": "57150",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57150&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-30",
@@ -3624,6 +3960,54 @@
           "datetime": "2027-01-04T20:10:00-06:00",
           "session_id": "57420",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57420&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "14:10",
+          "datetime": "2027-01-05T14:10:00-06:00",
+          "session_id": "57428",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57428&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "16:00",
+          "datetime": "2027-01-05T16:00:00-06:00",
+          "session_id": "18479",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18479&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "16:10",
+          "datetime": "2027-01-05T16:10:00-06:00",
+          "session_id": "57454",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57454&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "18:10",
+          "datetime": "2027-01-05T18:10:00-06:00",
+          "session_id": "57455",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57455&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "19:45",
+          "datetime": "2027-01-05T19:45:00-06:00",
+          "session_id": "18481",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18481&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "20:10",
+          "datetime": "2027-01-05T20:10:00-06:00",
+          "session_id": "57456",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57456&visLang=1"
         }
       ],
       "letterboxd": {
@@ -3824,6 +4208,38 @@
           "datetime": "2027-01-04T19:00:00-06:00",
           "session_id": "57406",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57406&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "14:20",
+          "datetime": "2027-01-05T14:20:00-06:00",
+          "session_id": "57426",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57426&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "16:40",
+          "datetime": "2027-01-05T16:40:00-06:00",
+          "session_id": "57449",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57449&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:30",
+          "datetime": "2027-01-05T18:30:00-06:00",
+          "session_id": "53927",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53927&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "19:00",
+          "datetime": "2027-01-05T19:00:00-06:00",
+          "session_id": "57450",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57450&visLang=1"
         }
       ],
       "letterboxd": {
@@ -3849,30 +4265,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010399&cinemas=001,003",
       "showtimes": [
-        {
-          "sede": "001",
-          "date": "2026-12-29",
-          "time": "19:35",
-          "datetime": "2026-12-29T19:35:00-06:00",
-          "session_id": "18205",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18205&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "21:00",
-          "datetime": "2026-12-29T21:00:00-06:00",
-          "session_id": "53740",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53740&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-30",
-          "time": "13:00",
-          "datetime": "2026-12-30T13:00:00-06:00",
-          "session_id": "18228",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18228&visLang=1"
-        },
         {
           "sede": "001",
           "date": "2026-12-30",
@@ -4088,6 +4480,54 @@
           "datetime": "2027-01-04T21:00:00-06:00",
           "session_id": "53869",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53869&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "13:00",
+          "datetime": "2027-01-05T13:00:00-06:00",
+          "session_id": "18474",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18474&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "15:10",
+          "datetime": "2027-01-05T15:10:00-06:00",
+          "session_id": "18475",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18475&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "16:00",
+          "datetime": "2027-01-05T16:00:00-06:00",
+          "session_id": "53920",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53920&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "17:25",
+          "datetime": "2027-01-05T17:25:00-06:00",
+          "session_id": "18476",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18476&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "19:35",
+          "datetime": "2027-01-05T19:35:00-06:00",
+          "session_id": "18477",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18477&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "datetime": "2027-01-05T21:00:00-06:00",
+          "session_id": "53933",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53933&visLang=1"
         }
       ],
       "letterboxd": {
@@ -4113,14 +4553,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010400&cinemas=003",
       "showtimes": [
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "20:45",
-          "datetime": "2026-12-29T20:45:00-06:00",
-          "session_id": "53733",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53733&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-30",
@@ -4184,6 +4616,14 @@
           "datetime": "2027-01-04T18:00:00-06:00",
           "session_id": "53860",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53860&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "18:00",
+          "datetime": "2027-01-05T18:00:00-06:00",
+          "session_id": "53912",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53912&visLang=1"
         }
       ],
       "letterboxd": {
@@ -4209,14 +4649,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010401&cinemas=001,002",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "20:50",
-          "datetime": "2026-12-29T20:50:00-06:00",
-          "session_id": "57188",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57188&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-30",
@@ -4512,6 +4944,62 @@
           "datetime": "2027-01-04T20:50:00-06:00",
           "session_id": "57398",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57398&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "13:50",
+          "datetime": "2027-01-05T13:50:00-06:00",
+          "session_id": "57422",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57422&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "14:00",
+          "datetime": "2027-01-05T14:00:00-06:00",
+          "session_id": "18482",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18482&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "16:10",
+          "datetime": "2027-01-05T16:10:00-06:00",
+          "session_id": "57436",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57436&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "16:30",
+          "datetime": "2027-01-05T16:30:00-06:00",
+          "session_id": "18483",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18483&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "18:30",
+          "datetime": "2027-01-05T18:30:00-06:00",
+          "session_id": "57437",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57437&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "19:00",
+          "datetime": "2027-01-05T19:00:00-06:00",
+          "session_id": "18484",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18484&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "20:50",
+          "datetime": "2027-01-05T20:50:00-06:00",
+          "session_id": "57438",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57438&visLang=1"
         }
       ],
       "letterboxd": {
@@ -4537,30 +5025,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010402&cinemas=002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "20:30",
-          "datetime": "2026-12-29T20:30:00-06:00",
-          "session_id": "57160",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57160&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "21:00",
-          "datetime": "2026-12-29T21:00:00-06:00",
-          "session_id": "53805",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53805&visLang=1"
-        },
-        {
-          "sede": "002",
-          "date": "2026-12-30",
-          "time": "13:00",
-          "datetime": "2026-12-30T13:00:00-06:00",
-          "session_id": "57206",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57206&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-30",
@@ -4760,6 +5224,38 @@
           "datetime": "2027-01-04T21:00:00-06:00",
           "session_id": "53901",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53901&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "15:10",
+          "datetime": "2027-01-05T15:10:00-06:00",
+          "session_id": "57433",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57433&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "17:50",
+          "datetime": "2027-01-05T17:50:00-06:00",
+          "session_id": "57447",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57447&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "20:40",
+          "datetime": "2027-01-05T20:40:00-06:00",
+          "session_id": "57448",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57448&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "datetime": "2027-01-05T21:00:00-06:00",
+          "session_id": "53931",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53931&visLang=1"
         }
       ],
       "letterboxd": {
@@ -4785,30 +5281,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010409&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-29",
-          "time": "20:00",
-          "datetime": "2026-12-29T20:00:00-06:00",
-          "session_id": "57155",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57155&visLang=1"
-        },
-        {
-          "sede": "003",
-          "date": "2026-12-29",
-          "time": "20:00",
-          "datetime": "2026-12-29T20:00:00-06:00",
-          "session_id": "53737",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53737&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-30",
-          "time": "13:15",
-          "datetime": "2026-12-30T13:15:00-06:00",
-          "session_id": "18257",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18257&visLang=1"
-        },
         {
           "sede": "002",
           "date": "2026-12-30",
@@ -5152,6 +5624,78 @@
           "datetime": "2027-01-04T20:00:00-06:00",
           "session_id": "53873",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53873&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "13:00",
+          "datetime": "2027-01-05T13:00:00-06:00",
+          "session_id": "18551",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18551&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "14:00",
+          "datetime": "2027-01-05T14:00:00-06:00",
+          "session_id": "57421",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57421&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "14:00",
+          "datetime": "2027-01-05T14:00:00-06:00",
+          "session_id": "53909",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53909&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "16:00",
+          "datetime": "2027-01-05T16:00:00-06:00",
+          "session_id": "18552",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18552&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "17:00",
+          "datetime": "2027-01-05T17:00:00-06:00",
+          "session_id": "57434",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57434&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "17:00",
+          "datetime": "2027-01-05T17:00:00-06:00",
+          "session_id": "53914",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53914&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "19:00",
+          "datetime": "2027-01-05T19:00:00-06:00",
+          "session_id": "18553",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18553&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "20:00",
+          "datetime": "2027-01-05T20:00:00-06:00",
+          "session_id": "57435",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57435&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "20:00",
+          "datetime": "2027-01-05T20:00:00-06:00",
+          "session_id": "53922",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53922&visLang=1"
         }
       ],
       "letterboxd": {
@@ -5177,22 +5721,6 @@
       "ciclo": null,
       "official_url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410&cinemas=001,002,003",
       "showtimes": [
-        {
-          "sede": "002",
-          "date": "2026-12-30",
-          "time": "13:20",
-          "datetime": "2026-12-30T13:20:00-06:00",
-          "session_id": "57200",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57200&visLang=1"
-        },
-        {
-          "sede": "001",
-          "date": "2026-12-30",
-          "time": "13:35",
-          "datetime": "2026-12-30T13:35:00-06:00",
-          "session_id": "19051",
-          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=19051&visLang=1"
-        },
         {
           "sede": "003",
           "date": "2026-12-30",
@@ -5368,6 +5896,46 @@
           "datetime": "2027-01-04T18:40:00-06:00",
           "session_id": "57414",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57414&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "13:30",
+          "datetime": "2027-01-05T13:30:00-06:00",
+          "session_id": "18489",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18489&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "14:30",
+          "datetime": "2027-01-05T14:30:00-06:00",
+          "session_id": "53905",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53905&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "15:00",
+          "datetime": "2027-01-05T15:00:00-06:00",
+          "session_id": "57430",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57430&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "15:05",
+          "datetime": "2027-01-05T15:05:00-06:00",
+          "session_id": "18490",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18490&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "18:40",
+          "datetime": "2027-01-05T18:40:00-06:00",
+          "session_id": "57462",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57462&visLang=1"
         }
       ],
       "letterboxd": {
@@ -5696,6 +6264,78 @@
           "datetime": "2027-01-04T21:00:00-06:00",
           "session_id": "53865",
           "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53865&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "13:00",
+          "datetime": "2027-01-05T13:00:00-06:00",
+          "session_id": "57431",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57431&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "14:30",
+          "datetime": "2027-01-05T14:30:00-06:00",
+          "session_id": "18494",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18494&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "15:30",
+          "datetime": "2027-01-05T15:30:00-06:00",
+          "session_id": "57463",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57463&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "15:30",
+          "datetime": "2027-01-05T15:30:00-06:00",
+          "session_id": "53902",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53902&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "17:00",
+          "datetime": "2027-01-05T17:00:00-06:00",
+          "session_id": "18495",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18495&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "18:00",
+          "datetime": "2027-01-05T18:00:00-06:00",
+          "session_id": "57464",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57464&visLang=1"
+        },
+        {
+          "sede": "001",
+          "date": "2027-01-05",
+          "time": "19:30",
+          "datetime": "2027-01-05T19:30:00-06:00",
+          "session_id": "18496",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18496&visLang=1"
+        },
+        {
+          "sede": "002",
+          "date": "2027-01-05",
+          "time": "20:20",
+          "datetime": "2027-01-05T20:20:00-06:00",
+          "session_id": "57465",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57465&visLang=1"
+        },
+        {
+          "sede": "003",
+          "date": "2027-01-05",
+          "time": "21:00",
+          "datetime": "2027-01-05T21:00:00-06:00",
+          "session_id": "53936",
+          "buy_url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53936&visLang=1"
         }
       ],
       "letterboxd": {
